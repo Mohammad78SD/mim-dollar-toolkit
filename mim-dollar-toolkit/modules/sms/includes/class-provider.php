@@ -33,7 +33,7 @@ class MDT_SMS_Providers {
 	public static function all() {
 		$providers = array(
 			'farazsms'     => array(
-				'label' => __( 'FarazSMS (IranPayamak)', 'mim-dollar-toolkit' ),
+				'label' => __( 'Faraz SMS', 'mim-dollar-toolkit' ),
 				'class' => 'MDT_SMS_Provider_FarazSMS',
 			),
 			'ippanel_edge' => array(

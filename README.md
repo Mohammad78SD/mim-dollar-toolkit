@@ -37,7 +37,7 @@ For shops that do not take online payment: the customer requests a pre-invoice, 
 
 ### SMS
 
-- Pattern (template) SMS through the **FarazSMS / IranPayamak API**. An older IPPanel Edge provider is still included.
+- Pattern (template) SMS through the **Faraz SMS API**. An older IPPanel Edge provider is still included.
 - Events: pre-invoice issued, new pre-invoice (to admins), payment confirmed, pre-invoice cancelled, and the login code.
 - Asynchronous sending through Action Scheduler, **one automatic retry** after 5 minutes on a network error or an HTTP 5xx answer. Client errors (such as 401 or 422) are not retried.
 - A test-send form and an account check (balance and lines) that never sends a message.
@@ -94,7 +94,7 @@ Key decisions:
 - PHP 7.4 or newer
 - WordPress 6.0 or newer
 - WooCommerce 7.0 or newer (the plugin header declares tested up to 11.1; the dev environment installs the current WooCommerce release)
-- For SMS and OTP: a FarazSMS (IranPayamak) account with pattern templates
+- For SMS and OTP: a Faraz SMS account with pattern templates
 
 ## Install
 
