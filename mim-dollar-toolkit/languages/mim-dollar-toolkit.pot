@@ -1458,7 +1458,7 @@ msgid "%1$s (code %2$s, HTTP %3$d)"
 msgstr ""
 
 #: modules/sms/includes/class-provider.php:36
-msgid "FarazSMS (IranPayamak)"
+msgid "Faraz SMS"
 msgstr ""
 
 #: modules/sms/includes/class-provider.php:40

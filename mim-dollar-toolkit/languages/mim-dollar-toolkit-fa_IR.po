@@ -1653,8 +1653,8 @@ msgid "%1$s (code %2$s, HTTP %3$d)"
 msgstr "%1$s (کد %2$s، HTTP %3$d)"
 
 #: modules/sms/includes/class-provider.php:36
-msgid "FarazSMS (IranPayamak)"
-msgstr "فرازاس‌ام‌اس (ایران‌پیامک)"
+msgid "Faraz SMS"
+msgstr "فراز اس‌ام‌اس"
 
 #: modules/sms/includes/class-provider.php:40
 msgid "IPPanel Edge (legacy)"
